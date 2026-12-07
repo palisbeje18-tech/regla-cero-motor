@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regla Cero · Motor 2.5D</title>
+  <style>
+    body { margin: 1rem auto; padding: 0 1rem; max-width: 48rem; background: #15141d; color: #f9f6ed; font: 1rem system-ui; }
+    canvas { display: block; width: min(100%, 42vh); height: auto; aspect-ratio: 9 / 16; background: #34374c; }
+    label { display: block; margin-top: .75rem; }
+    input { width: min(100%, 22rem); }
+    button { margin-top: .75rem; font: inherit; }
+  </style>
+</head>
+<body>
+  <h1>Regla Cero</h1>
+  <p>Demo del motor de animación 2.5D</p>
+  <canvas aria-label="Escena animada en un patio rural"></canvas>
+  <button type="button" disabled>Pausar</button>
+  <label>Fotograma <input type="range" min="0" value="0" disabled></label>
+  <p id="estado" role="status">Cargando la escena…</p>
+  <script type="module" src="./demo.js"></script>
+</body>
+</html>
